@@ -1,0 +1,19 @@
+<Page xmlns="http://schemas.nativescript.org/tns.xsd" navigatingTo="onNavigatingTo" loaded="onLoaded" class="page">
+  <ActionBar title="Cafetería Modelo 3" />
+  <ScrollView>
+    <StackLayout class="p-4">
+      <Label text="Token Firebase (Cafetería):" class="font-bold text-base" />
+      <Label text="{{ firebaseToken }}" textWrap="true" class="mb-4 text-sm" />
+
+      <Button text="Compartir Menú / Texto" tap="{{ onShareText }}" class="btn btn-primary mb-2" />
+      <Button text="Compartir Imagen del Café" tap="{{ onShareImage }}" class="btn btn-primary mb-2" />
+      <Button text="Tomar Foto en Cafetería" tap="{{ onTakePhoto }}" class="btn btn-primary mb-2" />
+      <Button text="Compartir Foto de Cámara" tap="{{ onShareCapturedPhoto }}" class="btn btn-primary mb-4" />
+
+      <Image src="{{ capturedPhoto }}" height="180" stretch="aspectFit" class="mb-4" />
+
+      <Label text="Ubicación de la Cafetería (Marker):" class="font-bold text-base mb-2" />
+      <ContentView id="mapContainer" height="240" />
+    </StackLayout>
+  </ScrollView>
+</Page>
